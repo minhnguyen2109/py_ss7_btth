@@ -54,7 +54,7 @@ while True:
         email_prefix += first_name.lower()   
         email = f"{email_prefix}@company.com"
         
-        year_last_two = year_raw[-2:]  # "04"
+        year_last_two = year_raw[-2:]  
         member_id = f"{first_name.upper()}{year_last_two}" 
 
         print("\n--- THẺ THÀNH VIÊN MỚI ---")
